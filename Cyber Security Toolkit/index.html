@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Toolkit</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        <h2>Cyber Security Toolkit</h2>
+
+    </div>
+
+    <button id="themeBtn">
+
+        🌙 Dark Mode
+
+    </button>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h1>
+
+        Secure Your Digital Life
+
+    </h1>
+
+    <p>
+
+        A Professional Cyber Security Toolkit using HTML, CSS & JavaScript.
+
+    </p>
+
+</section>
+
+<!-- ================= PASSWORD STRENGTH ================= -->
+
+<section class="card">
+
+    <h2>
+
+        <i class="fa-solid fa-lock"></i>
+
+        Password Strength Checker
+
+    </h2>
+
+    <div class="inputBox">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter Password">
+
+        <button id="showPassword">
+
+            👁
+
+        </button>
+
+    </div>
+
+    <button onclick="checkStrength()">
+
+        Check Password
+
+    </button>
+
+    <div class="strengthBar">
+
+        <div id="bar"></div>
+
+    </div>
+
+    <h3 id="result"></h3>
+
+</section>
+
+<!-- ================= PASSWORD GENERATOR ================= -->
+
+<section class="card">
+
+    <h2>
+
+        <i class="fa-solid fa-key"></i>
+
+        Password Generator
+
+    </h2>
+
+    <button onclick="generatePassword()">
+
+        Generate Strong Password
+
+    </button>
+
+    <input
+        type="text"
+        id="generatedPassword"
+        readonly>
+
+    <button onclick="copyPassword()">
+
+        Copy Password
+
+    </button>
+
+</section>
+
+<!-- ================= URL SAFETY CHECKER ================= -->
+
+<section class="card">
+
+    <h2>
+
+        <i class="fa-solid fa-globe"></i>
+
+        URL Safety Checker
+
+    </h2>
+
+    <input
+        type="text"
+        id="urlInput"
+        placeholder="https://example.com">
+
+    <button onclick="checkURL()">
+
+        Check URL
+
+    </button>
+
+    <h3 id="urlResult"></h3>
+
+</section><!-- ================= PHISHING DETECTOR ================= -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-fish"></i>
+        Phishing Detector
+    </h2>
+
+    <textarea
+        id="message"
+        rows="6"
+        placeholder="Paste suspicious email or message here..."></textarea>
+
+    <button onclick="detectPhishing()">
+
+        Scan Message
+
+    </button>
+
+    <h3 id="phishingResult"></h3>
+
+</section>
+
+<!-- ================= COMMON PASSWORD DETECTOR ================= -->
+
+<section class="card">
+
+    <h2>
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        Common Password Detector
+
+    </h2>
+
+    <input
+        type="password"
+        id="commonPassword"
+        placeholder="Enter Password">
+
+    <button onclick="checkCommonPassword()">
+
+        Check Password
+
+    </button>
+
+    <h3 id="commonResult"></h3>
+
+</section>
+
+<!-- ================= SECURITY TIPS ================= -->
+
+<section class="card">
+
+    <h2>
+
+        <i class="fa-solid fa-shield-virus"></i>
+
+        Cyber Security Tips
+
+    </h2>
+
+    <ul>
+
+        <li>✔ Use Strong Passwords (12+ Characters)</li>
+
+        <li>✔ Enable Two-Factor Authentication (2FA)</li>
+
+        <li>✔ Never Share OTP or Password</li>
+
+        <li>✔ Keep Windows & Software Updated</li>
+
+        <li>✔ Use HTTPS Websites Only</li>
+
+        <li>✔ Avoid Clicking Unknown Links</li>
+
+        <li>✔ Install Trusted Antivirus Software</li>
+
+        <li>✔ Backup Important Files Regularly</li>
+
+        <li>✔ Don't Use Same Password Everywhere</li>
+
+        <li>✔ Be Aware of Phishing Emails</li>
+
+    </ul>
+
+</section>
+
+<!-- ================= SECURITY DASHBOARD ================= -->
+
+<section class="card dashboard">
+
+    <h2>
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        Security Dashboard
+
+    </h2>
+
+    <div class="dashboard-box">
+
+        <div class="box">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <h3>Password Checker</h3>
+
+            <p>Check your password strength instantly.</p>
+
+        </div>
+
+        <div class="box">
+
+            <i class="fa-solid fa-key"></i>
+
+            <h3>Password Generator</h3>
+
+            <p>Create highly secure random passwords.</p>
+
+        </div>
+
+        <div class="box">
+
+            <i class="fa-solid fa-globe"></i>
+
+            <h3>URL Scanner</h3>
+
+            <p>Detect secure and insecure websites.</p>
+
+        </div>
+
+        <div class="box">
+
+            <i class="fa-solid fa-fish"></i>
+
+            <h3>Phishing Detector</h3>
+
+            <p>Identify suspicious email content.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        © 2026 Cyber Security Toolkit
+
+    </p>
+
+    <p>
+
+        Developed using HTML, CSS & JavaScript
+
+    </p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
